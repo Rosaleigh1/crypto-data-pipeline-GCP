@@ -1,0 +1,24 @@
+#sensitive files
+#  Service Account Key
+*.json
+**/*.json
+# environment variables
+.env
+.env.*
+
+# --- 2. Python ---
+# python compiled files
+__pycache__/
+*.pyc
+
+# --- 3. Airflow & Docker ---
+# Log files
+logs/
+# Database files
+airflow.db
+airflow-worker.pid
+
+# --- 4. OS/Editor Files ---
+.DS_Store
+.vscode/
+.idea/
